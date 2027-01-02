@@ -22,7 +22,7 @@
 
 <section class="panel"><h2>Konsep dasar web: dari mengetik domain sampai halaman tampil</h2>
 <ol>
-  <li><strong>Mengetik domain.</strong> Pengguna membuka <code>https://banksampahmawar-uas.my.id</code> di browser.</li>
+  <li><strong>Mengetik domain.</strong> Pengguna membuka <code>https://smphmawar.my.id</code> di browser.</li>
   <li><strong>DNS.</strong> Browser memeriksa cache. Bila belum ada, DNS resolver mencari alamat IP lewat root server, server <code>.id</code>, lalu nameserver hosting.</li>
   <li><strong>Server.</strong> Browser menyambung ke alamat IP itu di port 443 dan memeriksa sertifikat SSL.</li>
   <li><strong>Request.</strong> Browser mengirim permintaan HTTP, misalnya <code>GET /index.php</code>.</li>
