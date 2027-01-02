@@ -1,0 +1,19 @@
+Options -Indexes
+DirectoryIndex index.php
+<FilesMatch "^(config(\.example)?\.php|.*\.sql|README\.txt|\.gitignore)$">
+  Require all denied
+</FilesMatch>
+RedirectMatch 403 /(classes|views|\.git)(/|$)
+
+<IfModule mod_php.c>
+  php_flag display_errors off
+</IfModule>
+
+# Paksa HTTPS: hapus tanda # SETELAH SSL terpasang di hosting
+# <IfModule mod_rewrite.c>
+#   RewriteEngine On
+#   RewriteCond %{HTTP_HOST} \.my\.id$ [NC]
+#   RewriteCond %{HTTPS} !=on
+#   RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+# </IfModule>
